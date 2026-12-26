@@ -69,7 +69,7 @@ unsigned long lastBlackTime = 0;
 // DISTANCE SETTINGS
 // =====================================
 
-float wheelDiameter = 6.0;
+float wheelDiameter = 6.5;
 float pulsesPerRevolution = 20;
 
 float distance = 0;
